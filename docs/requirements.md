@@ -122,7 +122,7 @@ This repository builds node images from stock cloud images for
   | `IMAGE_VARIANT` | ✓ | ✓ | `kubeadm` or `qga` (added 2026-10-30; missing means `kubeadm`) |
   | `KUBERNETES_VERSION` | ✓ | – | e.g. `v1.36.5` |
   | `CONTAINERD_VERSION` | ✓ | – | e.g. `2.4.2` |
-  | `RUNC_VERSION` | ✓ | – | e.g. `1.5.2` |
+  | `RUNC_VERSION` | ✓ | – | e.g. `1.5.3` |
   | `PAUSE_IMAGE` | ✓ | – | as reported by `kubeadm config images list`, e.g. `registry.k8s.io/pause:<tag>` |
   | `BASE_IMAGE` | ✓ | ✓ | file name of the stock cloud image |
   | `BUILT` | ✓ | ✓ | UTC timestamp of the build (ISO 8601) |
